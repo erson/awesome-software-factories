@@ -891,6 +891,7 @@ How to measure whether a factory works.
 ## Related lists
 
 - [awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) - Orchestrators and session managers for coding agents.
+- [orchestration-atlas](https://github.com/erson/orchestration-atlas) - Metrics-backed index of 645 agent orchestration tools, with activity charts and CSV data.
 - [awesome-cli-coding-agents](https://github.com/bradAGI/awesome-cli-coding-agents) - Terminal-native coding agents and harnesses.
 - [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) - Skills, agents, plugins, and tooling for Claude Code.
 - [awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering) - Harness patterns, evals, memory, permissions, and orchestration.
